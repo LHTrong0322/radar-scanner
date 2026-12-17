@@ -3,7 +3,7 @@
  "eq0": 100,
  "open": [],
  "closed": [],
- "lastDay": 1797292800000,
+ "lastDay": 1797379200000,
  "log": [
   {
    "t": 1794471398455,
@@ -172,6 +172,11 @@
   },
   {
    "t": 1797412462133,
+   "note": "BTC dưới EMA200 · Dow 1D giảm → chỉ xét cổ phiếu/hàng hoá",
+   "cands": []
+  },
+  {
+   "t": 1797487588681,
    "note": "BTC dưới EMA200 · Dow 1D giảm → chỉ xét cổ phiếu/hàng hoá",
    "cands": []
   }
