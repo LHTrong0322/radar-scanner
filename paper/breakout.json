@@ -13,7 +13,7 @@
   }
  ],
  "closed": [],
- "lastDay": 1797638400000,
+ "lastDay": 1797724800000,
  "log": [
   {
    "t": 1794471398455,
@@ -206,6 +206,11 @@
    "cands": [
     "AVGO"
    ]
+  },
+  {
+   "t": 1797832424815,
+   "note": "BTC dưới EMA200 · Dow 1D chưa rõ → chỉ xét cổ phiếu/hàng hoá",
+   "cands": []
   }
  ]
 }
