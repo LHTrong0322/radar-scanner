@@ -14,7 +14,7 @@
   }
  ],
  "closed": [],
- "lastDay": 1798243200000,
+ "lastDay": 1798329600000,
  "log": [
   {
    "t": 1794471398455,
@@ -240,6 +240,11 @@
   },
   {
    "t": 1798351170162,
+   "note": "BTC dưới EMA200 · Dow 1D chưa rõ → chỉ xét cổ phiếu/hàng hoá",
+   "cands": []
+  },
+  {
+   "t": 1798440962297,
    "note": "BTC dưới EMA200 · Dow 1D chưa rõ → chỉ xét cổ phiếu/hàng hoá",
    "cands": []
   }
